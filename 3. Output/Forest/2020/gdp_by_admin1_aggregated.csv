@@ -1,0 +1,153 @@
+L1_CODE,L0_CODE,L0_NAME,L1_NAME,total_gdp,geo_level,wb_status,sovereign,Disputed
+AFG1,AFG1,Afghanistan,Badakhshan,2374.302208,0,Member State,AFG,ND
+AFG10,AFG1,Afghanistan,Ghor,1379.342592,0,Member State,AFG,ND
+AFG11,AFG1,Afghanistan,Hilmand,1640.516608,0,Member State,AFG,ND
+AFG12,AFG1,Afghanistan,Hirat,7870.386688,0,Member State,AFG,ND
+AFG13,AFG1,Afghanistan,Jawzjan,1299.855104,0,Member State,AFG,ND
+AFG14,AFG1,Afghanistan,Kabul,18319.009792,0,Member State,AFG,ND
+AFG15,AFG1,Afghanistan,Kandahar,4405.769216,0,Member State,AFG,ND
+AFG16,AFG1,Afghanistan,Kapisa,885.625472,0,Member State,AFG,ND
+AFG17,AFG1,Afghanistan,Khost,1536.739328,0,Member State,AFG,ND
+AFG18,AFG1,Afghanistan,Kunar,1378.51584,0,Member State,AFG,ND
+AFG19,AFG1,Afghanistan,Kunduz,2048.055168,0,Member State,AFG,ND
+AFG2,AFG1,Afghanistan,Badghis,1183.174784,0,Member State,AFG,ND
+AFG20,AFG1,Afghanistan,Laghman,1066.34656,0,Member State,AFG,ND
+AFG21,AFG1,Afghanistan,Logar,851.415744,0,Member State,AFG,ND
+AFG22,AFG1,Afghanistan,Nangarhar,3774.25152,0,Member State,AFG,ND
+AFG23,AFG1,Afghanistan,Nimroz,1530.523776,0,Member State,AFG,ND
+AFG24,AFG1,Afghanistan,Nuristan,269.697856,0,Member State,AFG,ND
+AFG25,AFG1,Afghanistan,Paktika,840.750912,0,Member State,AFG,ND
+AFG26,AFG1,Afghanistan,Paktya,1043.994432,0,Member State,AFG,ND
+AFG27,AFG1,Afghanistan,Panjsher,458.853344,0,Member State,AFG,ND
+AFG28,AFG1,Afghanistan,Parwan,1440.651904,0,Member State,AFG,ND
+AFG29,AFG1,Afghanistan,Samangan,668.684032,0,Member State,AFG,ND
+AFG3,AFG1,Afghanistan,Baghlan,1466.414848,0,Member State,AFG,ND
+AFG30,AFG1,Afghanistan,Sar-e-Pul,794.920896,0,Member State,AFG,ND
+AFG31,AFG1,Afghanistan,Takhar,2269.753344,0,Member State,AFG,ND
+AFG32,AFG1,Afghanistan,Uruzgan,608.544128,0,Member State,AFG,ND
+AFG33,AFG1,Afghanistan,Wardak,1258.5536,0,Member State,AFG,ND
+AFG34,AFG1,Afghanistan,Zabul,556.922048,0,Member State,AFG,ND
+AFG4,AFG1,Afghanistan,Balkh,5503.619584,0,Member State,AFG,ND
+AFG5,AFG1,Afghanistan,Bamyan,810.237952,0,Member State,AFG,ND
+AFG6,AFG1,Afghanistan,Daykundi,794.713344,0,Member State,AFG,ND
+AFG7,AFG1,Afghanistan,Farah,932.213632,0,Member State,AFG,ND
+AFG8,AFG1,Afghanistan,Faryab,2062.206592,0,Member State,AFG,ND
+AFG9,AFG1,Afghanistan,Ghazni,1467.468416,0,Member State,AFG,ND
+BGD35,BGD23,Bangladesh,Barishal,49811.038208,0,Member State,BGD,ND
+BGD36,BGD23,Bangladesh,Chattogram,226373.599232,0,Member State,BGD,ND
+BGD37,BGD23,Bangladesh,Dhaka,435516.571648,0,Member State,BGD,ND
+BGD38,BGD23,Bangladesh,Khulna,129338.310656,0,Member State,BGD,ND
+BGD39,BGD23,Bangladesh,Mymensingh,74678.894592,0,Member State,BGD,ND
+BGD40,BGD23,Bangladesh,Rajshahi,132783.251456,0,Member State,BGD,ND
+BGD41,BGD23,Bangladesh,Rangpur,101541.429248,0,Member State,BGD,ND
+BGD42,BGD23,Bangladesh,Sylhet,67104.903168,0,Member State,BGD,ND
+BTN43,BTN31,Bhutan,Bumthang,124.784008,0,Member State,BTN,ND
+BTN44,BTN31,Bhutan,Chhukha,4774.214144,0,Member State,BTN,ND
+BTN45,BTN31,Bhutan,Dagana,196.167856,0,Member State,BTN,ND
+BTN46,BTN31,Bhutan,Gasa,35.04314,0,Member State,BTN,ND
+BTN47,BTN31,Bhutan,Haa,264.742944,0,Member State,BTN,ND
+BTN48,BTN31,Bhutan,Lhuentse,131.08128,0,Member State,BTN,ND
+BTN49,BTN31,Bhutan,Monggar,402.994432,0,Member State,BTN,ND
+BTN50,BTN31,Bhutan,Paro,867.131648,0,Member State,BTN,ND
+BTN51,BTN31,Bhutan,Pemagatshel,336.44864,0,Member State,BTN,ND
+BTN52,BTN31,Bhutan,Punakha,891.270208,0,Member State,BTN,ND
+BTN53,BTN31,Bhutan,Samdrupjongkhar,790.417536,0,Member State,BTN,ND
+BTN54,BTN31,Bhutan,Samtse,4911.351296,0,Member State,BTN,ND
+BTN55,BTN31,Bhutan,Sarpang,304.535584,0,Member State,BTN,ND
+BTN56,BTN31,Bhutan,Thimphu,2187.386624,0,Member State,BTN,ND
+BTN57,BTN31,Bhutan,Trashigang,849.714432,0,Member State,BTN,ND
+BTN58,BTN31,Bhutan,Trashiyangtse,293.277952,0,Member State,BTN,ND
+BTN59,BTN31,Bhutan,Trongsa,171.633104,0,Member State,BTN,ND
+BTN60,BTN31,Bhutan,Tsirang,387.006688,0,Member State,BTN,ND
+BTN61,BTN31,Bhutan,Wangduephodrang,830.6368,0,Member State,BTN,ND
+BTN62,BTN31,Bhutan,Zhemgang,216.526,0,Member State,BTN,ND
+DS38520,DS38520,Arunchal Pradesh,Arunchal Pradesh,13351.74656,0,,,D
+DS38521,DS38521,Disputed - India/Pakistan,Disputed - India/Pakistan,6.11277,0,,,D
+DS38522,DS38522,"Disputed Area, China-India-Nepal","Disputed Area, China-India-Nepal",0.596,0,,,D
+DS38523,DS38523,Disputed Area - China-India,Disputed Area - China-India,0.425759,0,,,D
+DS38524,DS38524,Disputed Area - China-India,Disputed Area - China-India,4.312447,0,,,D
+DS38525,DS38525,Disputed Area - China-India,Disputed Area - China-India,36.88636,0,,,D
+DS38526,DS38526,Disputed Area - China-India,Disputed Area - China-India,4.740273,0,,,D
+DS38527,DS38527,Disputed - India/Pakistan,Disputed - India/Pakistan,0.034806,0,,,D
+DS38528,DS38528,Disputed - India/Pakistan,Disputed - India/Pakistan,0.034806,0,,,D
+DS38529,DS38529,Disputed - India/Pakistan,Disputed - India/Pakistan,0.985788,0,,,D
+DS38530,DS38530,Disputed - India/Pakistan,Disputed - India/Pakistan,66.457464,0,,,D
+IND63,IND115,India,Andaman and Nicobar Islands,4632.914944,0,Member State,IND,ND
+IND64,IND115,India,Andhra Pradesh,515046.11328,0,Member State,IND,ND
+IND65,IND115,India,Arunachal Pradesh,8181.691392,0,Member State,IND,ND
+IND66,IND115,India,Assam,172306.251776,0,Member State,IND,ND
+IND67,IND115,India,Bihar,324977.491968,0,Member State,IND,ND
+IND68,IND115,India,Chandigarh,26392.926208,0,Member State,IND,ND
+IND69,IND115,India,Chhattisgarh,174080.540672,0,Member State,IND,ND
+IND70,IND115,India,Dadra and Nagar Haveli,7224.671232,0,Member State,IND,ND
+IND71,IND115,India,Daman and Diu,2977.861632,0,Member State,IND,ND
+IND72,IND115,India,Delhi,445687.23456,0,Member State,IND,ND
+IND73,IND115,India,Goa,35694.30528,0,Member State,IND,ND
+IND74,IND115,India,Gujarat,815359.655936,0,Member State,IND,ND
+IND75,IND115,India,Haryana,476264.333312,0,Member State,IND,ND
+IND76,IND115,India,Himachal Pradesh,82413.756416,0,Member State,IND,ND
+IND77,IND115,India,Jammu and Kashmir,86426.402816,0,Sovereignty unsettled,IND,ND
+IND78,IND115,India,Jharkhand,177123.672064,0,Member State,IND,ND
+IND79,IND115,India,Karnataka,916200.751104,0,Member State,IND,ND
+IND80,IND115,India,Kerala,475303.247872,0,Member State,IND,ND
+IND81,IND115,India,Lakshadweep,0.0,0,Member State,IND,ND
+IND82,IND115,India,Madhya Pradesh,502939.779072,0,Member State,IND,ND
+IND83,IND115,India,Maharashtra,1318487.719936,0,Member State,IND,ND
+IND84,IND115,India,Manipur,17905.135616,0,Member State,IND,ND
+IND85,IND115,India,Meghalaya,36782.604288,0,Member State,IND,ND
+IND86,IND115,India,Mizoram,11470.130176,0,Member State,IND,ND
+IND87,IND115,India,Nagaland,16237.200384,0,Member State,IND,ND
+IND88,IND115,India,Odisha,263034.503168,0,Member State,IND,ND
+IND89,IND115,India,Puducherry,25857.032192,0,Member State,IND,ND
+IND90,IND115,India,Punjab,285984.325632,0,Member State,IND,ND
+IND91,IND115,India,Rajasthan,526920.25344,0,Member State,IND,ND
+IND92,IND115,India,Sikkim,14516.165632,0,Member State,IND,ND
+IND93,IND115,India,Tamil Nadu,938485.809152,0,Member State,IND,ND
+IND94,IND115,India,Telangana,486121.209856,0,Member State,IND,ND
+IND95,IND115,India,Tripura,40736.301056,0,Member State,IND,ND
+IND96,IND115,India,Uttar Pradesh,932864.458752,0,Member State,IND,ND
+IND97,IND115,India,Uttarakhand,117618.44224,0,Member State,IND,ND
+IND98,IND115,India,West Bengal,689140.924416,0,Member State,IND,ND
+LKA100,LKA231,Sri Lanka,Eastern,16544.338944,0,Member State,LKA,ND
+LKA101,LKA231,Sri Lanka,North Central,19084.353536,0,Member State,LKA,ND
+LKA102,LKA231,Sri Lanka,North Western,34833.985536,0,Member State,LKA,ND
+LKA103,LKA231,Sri Lanka,Northern,11146.482688,0,Member State,LKA,ND
+LKA104,LKA231,Sri Lanka,Sabaragamuwa,33816.356864,0,Member State,LKA,ND
+LKA105,LKA231,Sri Lanka,Southern,31224.782848,0,Member State,LKA,ND
+LKA106,LKA231,Sri Lanka,Uva,17979.46368,0,Member State,LKA,ND
+LKA107,LKA231,Sri Lanka,Western,110168.875008,0,Member State,LKA,ND
+LKA99,LKA231,Sri Lanka,Central,35626.102784,0,Member State,LKA,ND
+MDV108,MDV154,Maldives,Alifu Alifu,38.543196,0,Member State,MDV,ND
+MDV109,MDV154,Maldives,Alifu Dhaalu,0.0,0,Member State,MDV,ND
+MDV110,MDV154,Maldives,Baa,0.786605,0,Member State,MDV,ND
+MDV111,MDV154,Maldives,Dhaalu,0.0,0,Member State,MDV,ND
+MDV112,MDV154,Maldives,Faafu,31.764836,0,Member State,MDV,ND
+MDV113,MDV154,Maldives,Gaafu Alifu,9.851248,0,Member State,MDV,ND
+MDV114,MDV154,Maldives,Gaafu Dhaalu,30.999446,0,Member State,MDV,ND
+MDV115,MDV154,Maldives,Haa Alifu,12.481757,0,Member State,MDV,ND
+MDV116,MDV154,Maldives,Haa Dhaalu,48.43612,0,Member State,MDV,ND
+MDV117,MDV154,Maldives,Kaafu,211.598288,0,Member State,MDV,ND
+MDV118,MDV154,Maldives,Laamu,160.524464,0,Member State,MDV,ND
+MDV119,MDV154,Maldives,Lhaviyani,0.0,0,Member State,MDV,ND
+MDV120,MDV154,Maldives,Male',211.598288,0,Member State,MDV,ND
+MDV121,MDV154,Maldives,Meemu,18.531888,0,Member State,MDV,ND
+MDV122,MDV154,Maldives,Noonu,0.0,0,Member State,MDV,ND
+MDV123,MDV154,Maldives,Raa,13.342257,0,Member State,MDV,ND
+MDV124,MDV154,Maldives,Seenu,386.461056,0,Member State,MDV,ND
+MDV125,MDV154,Maldives,Shaviyani,0.0,0,Member State,MDV,ND
+MDV126,MDV154,Maldives,Thaa,22.405436,0,Member State,MDV,ND
+MDV127,MDV154,Maldives,Vaavu,0.0,0,Member State,MDV,ND
+NPL128,NPL175,Nepal,Five,20703.227904,0,Member State,NPL,ND
+NPL129,NPL175,Nepal,Four,9202.627584,0,Member State,NPL,ND
+NPL130,NPL175,Nepal,One,26361.962496,0,Member State,NPL,ND
+NPL131,NPL175,Nepal,Seven,12774.317056,0,Member State,NPL,ND
+NPL132,NPL175,Nepal,Six,4294.28992,0,Member State,NPL,ND
+NPL133,NPL175,Nepal,Three,36995.739648,0,Member State,NPL,ND
+NPL134,NPL175,Nepal,Two,32592.664576,0,Member State,NPL,ND
+PAK135,PAK188,Pakistan,Azad Jammu and Kashmir,22729.334784,0,Sovereignty unsettled,PAK,ND
+PAK136,PAK188,Pakistan,Gilgit Baltistan,4945.483264,0,Sovereignty unsettled,PAK,ND
+PAK137,PAK188,Pakistan,Balochistan,31436.642304,0,Member State,PAK,ND
+PAK138,PAK188,Pakistan,Khyber Pakhtunkhwa,194253.34374399998,0,Member State,PAK,ND
+PAK139,PAK188,Pakistan,Federal Capital Territory,32244.348928,0,Member State,PAK,ND
+PAK140,PAK188,Pakistan,Punjab,790034.448384,0,Member State,PAK,ND
+PAK141,PAK188,Pakistan,Sindh,277612.068864,0,Member State,PAK,ND
